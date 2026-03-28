@@ -1,0 +1,15 @@
+# System files
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# IDE
+.qodo/
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Uploaded profiles (user data)
+profiles/
